@@ -8,5 +8,6 @@ int main() {
 
     std::cout << "Sum: " << a + b << '\n';
     std::cout << "Difference: " << a - b << '\n';
+    std::cout << "Product: " << a * b << '\n';
     return 0;
 }
