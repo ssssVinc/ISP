@@ -2,7 +2,7 @@
 
 int main() {
     int a, b;
-    std::cout << "Калькулятор\n";
+    std::cout << "Калькулятор - версия 2\n";
     std::cout << "Два числа введи: ";
     std::cin >> a >> b;
 
