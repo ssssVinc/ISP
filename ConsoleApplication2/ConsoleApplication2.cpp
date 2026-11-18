@@ -7,6 +7,6 @@ int main() {
     std::cin >> a >> b;
 
     std::cout << "Sum: " << a + b << '\n';
-
+    std::cout << "Difference: " << a - b << '\n';
     return 0;
 }
